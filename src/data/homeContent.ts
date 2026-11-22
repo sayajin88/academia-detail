@@ -9,7 +9,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: '¿Dónde se imparten los cursos?',
     answer:
-      'En las instalaciones de Detail Park, en la calle Metalurgias 13 de Alicante: un centro de detailing en activo, no un aula. Trabajas con pulidoras, productos y vehículos reales desde el primer día.',
+      'En las instalaciones de Detail Park, en la calle Metalurgias 3 de Alicante: un centro de detailing en activo, no un aula. Trabajas con pulidoras, productos y vehículos reales desde el primer día.',
   },
   {
     question: '¿Cuántos alumnos hay por grupo?',

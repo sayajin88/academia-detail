@@ -22,7 +22,7 @@ const BASE_URL = "https://academiadetail.com";
 // ORGANIZATION SCHEMA COMPLETO CON SAMEAS
 // ============================================
 // Google Maps Place URL canónica (same as SEO.tsx)
-const GOOGLE_MAPS_PLACE_URL = "https://www.google.com/maps/place/Detail+Park/@38.3377617,-0.5168395,17z/data=!4m6!3m5!1s0xd623648a719504f:0xd9b48559af87cfc6!8m2!3d38.3377617!4d-0.5168395";
+const GOOGLE_MAPS_PLACE_URL = "https://www.google.com/maps/place/Detail+Park/@38.3376727,-0.514639,17z/data=!4m6!3m5!1s0xd623648a719504f:0xd9b48559af87cfc6!8m2!3d38.3376727!4d-0.514639";
 
 export const organizationSchemaComplete = {
   "@context": "https://schema.org",
@@ -49,7 +49,7 @@ export const organizationSchemaComplete = {
   paymentAccepted: "Efectivo, Tarjeta de Crédito, Transferencia Bancaria",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Calle Metalurgias, 13",
+    streetAddress: "Calle Metalurgias, 3",
     addressLocality: "Alicante",
     addressRegion: "Comunidad Valenciana",
     postalCode: "03008",
@@ -57,8 +57,8 @@ export const organizationSchemaComplete = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 38.3377617,
-    longitude: -0.5168395,
+    latitude: 38.3376727,
+    longitude: -0.514639,
   },
   sameAs: [
     "http://www.detailpark.com/",
@@ -200,7 +200,7 @@ export const generateCourseSchemaEnhanced = (course: {
             name: "Academia Detail - Taller 100% Real",
             address: {
               "@type": "PostalAddress" as const,
-              streetAddress: "Calle Metalurgias, 13",
+              streetAddress: "Calle Metalurgias, 3",
               addressLocality: "Alicante",
               postalCode: "03008",
               addressCountry: "ES",
@@ -234,7 +234,7 @@ export const generateCourseSchemaEnhanced = (course: {
               name: "Academia Detail - Taller 100% Real",
               address: {
                 "@type": "PostalAddress" as const,
-                streetAddress: "Calle Metalurgias, 13",
+                streetAddress: "Calle Metalurgias, 3",
                 addressLocality: "Alicante",
                 postalCode: "03008",
                 addressCountry: "ES",
@@ -378,7 +378,7 @@ export const generateEventSchema = (event: {
     name: event.location || "Academia Detail - Taller 100% Real",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Calle Metalurgias, 13",
+      streetAddress: "Calle Metalurgias, 3",
       addressLocality: "Alicante",
       postalCode: "03008",
       addressCountry: "ES",
@@ -504,7 +504,7 @@ export const marketingServiceSchema = {
     email: "info@academiadetail.com",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Calle Metalurgias, 13",
+      streetAddress: "Calle Metalurgias, 3",
       addressLocality: "Alicante",
       addressRegion: "Comunidad Valenciana",
       postalCode: "03008",
@@ -676,7 +676,7 @@ export const seoConfig = {
             name: "Detail Park",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "Calle Metalurgias, 13",
+              streetAddress: "Calle Metalurgias, 3",
               addressLocality: "Alicante",
               postalCode: "03008",
               addressCountry: "ES",
@@ -891,7 +891,7 @@ export const seoConfig = {
           email: "info@academiadetail.com",
           address: {
             "@type": "PostalAddress",
-            streetAddress: "Calle Metalurgias, 13",
+            streetAddress: "Calle Metalurgias, 3",
             addressLocality: "Alicante",
             postalCode: "03008",
             addressCountry: "ES",

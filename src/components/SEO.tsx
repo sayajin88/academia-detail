@@ -70,7 +70,7 @@ export const BUSINESS_RATING_VALUE = "4.8";
 export const BUSINESS_REVIEW_COUNT = "218";
 
 // Google Maps Place URL canónica (usar Place ID real cuando esté disponible)
-const GOOGLE_MAPS_PLACE_URL = "https://www.google.com/maps/place/Detail+Park/@38.3377617,-0.5168395,17z/data=!4m6!3m5!1s0xd623648a719504f:0xd9b48559af87cfc6!8m2!3d38.3377617!4d-0.5168395";
+const GOOGLE_MAPS_PLACE_URL = "https://www.google.com/maps/place/Detail+Park/@38.3376727,-0.514639,17z/data=!4m6!3m5!1s0xd623648a719504f:0xd9b48559af87cfc6!8m2!3d38.3376727!4d-0.514639";
 
 // LocalBusiness Schema with complete business data for local SEO - Emphasizing REAL WORKSHOP
 export const localBusinessSchema = {
@@ -96,7 +96,7 @@ export const localBusinessSchema = {
   "paymentAccepted": "Efectivo, Tarjeta de Crédito, Transferencia Bancaria",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Calle Metalurgias, 13",
+    "streetAddress": "Calle Metalurgias, 3",
     "addressLocality": "Alicante",
     "addressRegion": "Comunidad Valenciana",
     "postalCode": "03008",
@@ -104,8 +104,8 @@ export const localBusinessSchema = {
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 38.3377617,
-    "longitude": -0.5168395
+    "latitude": 38.3376727,
+    "longitude": -0.514639
   },
   "openingHoursSpecification": [
     {
@@ -125,8 +125,8 @@ export const localBusinessSchema = {
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 38.3377617,
-      "longitude": -0.5168395
+      "latitude": 38.3376727,
+      "longitude": -0.514639
     },
     "geoRadius": "50000"
   },
@@ -383,7 +383,7 @@ export const courseDetailingSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"
@@ -438,7 +438,7 @@ export const courseWrappingSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"
@@ -493,7 +493,7 @@ export const coursePPFSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"
@@ -548,7 +548,7 @@ export const courseRestauracionSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"
@@ -597,7 +597,7 @@ export const courseFormacionProfesionalSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"
@@ -650,7 +650,7 @@ export const courseJornadaZeroSchema = {
       "name": "Detail Park",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Metalurgias, 13",
+        "streetAddress": "Calle Metalurgias, 3",
         "addressLocality": "Alicante",
         "postalCode": "03008",
         "addressCountry": "ES"

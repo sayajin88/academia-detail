@@ -28,7 +28,7 @@ export default function PoliticaPrivacidad() {
                 <ul className="list-none space-y-1">
                   <li><strong className="text-foreground">Razón social:</strong> Detailing Car & Parking Club S.L.</li>
                   <li><strong className="text-foreground">CIF:</strong> B75683300</li>
-                  <li><strong className="text-foreground">Dirección:</strong> Calle Metalurgias, 13 – 03008 Alicante, España</li>
+                  <li><strong className="text-foreground">Dirección:</strong> Calle Metalurgias, 3 – 03008 Alicante, España</li>
                   <li><strong className="text-foreground">Email:</strong> info@academiadetail.com</li>
                   <li><strong className="text-foreground">Teléfono:</strong> +34 622 773 555</li>
                 </ul>
@@ -98,7 +98,7 @@ export default function PoliticaPrivacidad() {
               {/* Aviso legal */}
               <section>
                 <h2 className="mb-3 text-2xl text-foreground">10. Aviso Legal</h2>
-                <p>En cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa que este sitio web es propiedad de Detailing Car & Parking Club S.L., con CIF B75683300 y domicilio en Calle Metalurgias, 13 – 03008 Alicante.</p>
+                <p>En cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa que este sitio web es propiedad de Detailing Car & Parking Club S.L., con CIF B75683300 y domicilio en Calle Metalurgias, 3 – 03008 Alicante.</p>
               </section>
 
               {/* Última actualización */}

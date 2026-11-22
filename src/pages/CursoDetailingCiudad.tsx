@@ -53,7 +53,7 @@ const cityData: Record<string, CityInfo> = {
     ],
     tip: 'Lo más cómodo es llegar en tren la tarde anterior al primer día y volver al terminar el cuarto.',
     whereAnswer:
-      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 13). Desde Madrid se llega en unas 2 h 30 min en tren de alta velocidad, y te ayudamos a buscar alojamiento cerca del taller.',
+      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 3). Desde Madrid se llega en unas 2 h 30 min en tren de alta velocidad, y te ayudamos a buscar alojamiento cerca del taller.',
     seoTitle: 'Curso de Detailing para alumnos de Madrid | Taller real en Alicante',
     seoDescription:
       'Curso de detailing presencial de 4 días en un taller real de Alicante, a unas 2 h 30 min de Madrid en tren. Grupos de máximo 3 alumnos, comida incluida y certificado.',
@@ -71,7 +71,7 @@ const cityData: Record<string, CityInfo> = {
     ],
     tip: 'Si vienes en avión, reserva la llegada la tarde anterior: las jornadas empiezan por la mañana y duran unas 8 horas.',
     whereAnswer:
-      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 13). Desde Barcelona hay vuelo directo de algo más de una hora al aeropuerto de Alicante-Elche, y te ayudamos a buscar alojamiento cerca del taller.',
+      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 3). Desde Barcelona hay vuelo directo de algo más de una hora al aeropuerto de Alicante-Elche, y te ayudamos a buscar alojamiento cerca del taller.',
     seoTitle: 'Curso de Detailing para alumnos de Barcelona | Taller real en Alicante',
     seoDescription:
       'Curso de detailing presencial de 4 días en un taller real de Alicante, a algo más de una hora de Barcelona en avión. Grupos de máximo 3 alumnos, comida incluida y certificado.',
@@ -88,7 +88,7 @@ const cityData: Record<string, CityInfo> = {
     ],
     tip: 'Desde Valencia se puede ir y volver cada día, pero con jornadas de unas 8 horas suele compensar dormir en Alicante durante el curso.',
     whereAnswer:
-      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 13). Desde Valencia se llega en unas 2 horas en tren o en coche.',
+      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 3). Desde Valencia se llega en unas 2 horas en tren o en coche.',
     seoTitle: 'Curso de Detailing para alumnos de Valencia | Taller real en Alicante',
     seoDescription:
       'Curso de detailing presencial de 4 días en un taller real de Alicante, a unas 2 horas de Valencia en tren o en coche. Grupos de máximo 3 alumnos, comida incluida y certificado.',
@@ -106,7 +106,7 @@ const cityData: Record<string, CityInfo> = {
     ],
     tip: 'Con un viaje de varias horas, lo habitual es llegar el día anterior y volver al día siguiente de terminar.',
     whereAnswer:
-      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 13). Desde Sevilla se llega en unas 6 horas en coche o en tren con transbordo en Madrid, y te ayudamos a buscar alojamiento cerca del taller.',
+      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 3). Desde Sevilla se llega en unas 6 horas en coche o en tren con transbordo en Madrid, y te ayudamos a buscar alojamiento cerca del taller.',
     seoTitle: 'Curso de Detailing para alumnos de Sevilla | Taller real en Alicante',
     seoDescription:
       '¿Quieres aprender detailing desde Sevilla? Curso presencial de 4 días en un taller real de Alicante. Grupos de máximo 3 alumnos, comida incluida, certificado y ayuda con el alojamiento.',
@@ -124,7 +124,7 @@ const cityData: Record<string, CityInfo> = {
     ],
     tip: 'Si vienes en avión, reserva la llegada la tarde anterior: las jornadas empiezan por la mañana y duran unas 8 horas.',
     whereAnswer:
-      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 13). Desde Bilbao hay vuelo directo al aeropuerto de Alicante-Elche, y te ayudamos a buscar alojamiento cerca del taller.',
+      'No. Todos los cursos son presenciales en Detail Park, en Alicante (Calle Metalurgias, 3). Desde Bilbao hay vuelo directo al aeropuerto de Alicante-Elche, y te ayudamos a buscar alojamiento cerca del taller.',
     seoTitle: 'Curso de Detailing para alumnos de Bilbao | Taller real en Alicante',
     seoDescription:
       '¿Eres de Bilbao? Curso de detailing presencial de 4 días en un taller real de Alicante, con vuelo directo desde Bilbao. Grupos de máximo 3 alumnos, comida incluida y certificado.',
