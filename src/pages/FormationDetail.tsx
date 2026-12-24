@@ -19,6 +19,7 @@ const CoursePricing = lazy(() => import('@/components/course/CoursePricing').the
 const CourseWaitlist = lazy(() => import('@/components/course/CourseWaitlist').then((m) => ({ default: m.CourseWaitlist })));
 const StudentReviews = lazy(() => import('@/components/ds/StudentReviews').then((m) => ({ default: m.StudentReviews })));
 const BrandStrip = lazy(() => import('@/components/ds/BrandStrip').then((m) => ({ default: m.BrandStrip })));
+const TiendaCosaFina = lazy(() => import('@/components/ds/TiendaCosaFina').then((m) => ({ default: m.TiendaCosaFina })));
 const CourseFaq = lazy(() => import('@/components/course/CourseFaq').then((m) => ({ default: m.CourseFaq })));
 const CtaBand = lazy(() => import('@/components/ds/CtaBand').then((m) => ({ default: m.CtaBand })));
 
@@ -88,6 +89,14 @@ export default function FormationDetailPage() {
               {formation.instructor && <CourseInstructor instructor={formation.instructor} />}
               <CoursePricing formation={formation} />
               <BrandStrip group={formation.brandGroup} />
+              {!['curso-detailing-profesional', 'curso-vinilado-vehiculos'].includes(slug) && (
+                <TiendaCosaFina
+                  campaign={`curso-${slug}`}
+                  title="El material que usarás,"
+                  accent="en tu casa"
+                  lead="La química profesional con la que practicamos en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a toda España."
+                />
+              )}
               <StudentReviews tone="card" />
               <CourseFaq faqs={formation.faqs} />
               <CtaBand

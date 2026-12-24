@@ -15,6 +15,7 @@ const HomeBusiness = lazy(() => import('@/components/home/HomeBusiness').then((m
 const BrandStrip = lazy(() => import('@/components/ds/BrandStrip').then((m) => ({ default: m.BrandStrip })));
 const HomeFaq = lazy(() => import('@/components/home/HomeFaq').then((m) => ({ default: m.HomeFaq })));
 const CtaBand = lazy(() => import('@/components/ds/CtaBand').then((m) => ({ default: m.CtaBand })));
+const TiendaCosaFina = lazy(() => import('@/components/ds/TiendaCosaFina').then((m) => ({ default: m.TiendaCosaFina })));
 
 const Placeholder = () => <div className="ds-section" aria-hidden="true" />;
 
@@ -33,6 +34,7 @@ export default function Home() {
           <StudentReviews tone="card" />
           <BrandStrip />
           <HomeBusiness />
+          <TiendaCosaFina campaign="home-equipate" />
           <HomeFaq />
           <CtaBand />
         </Suspense>

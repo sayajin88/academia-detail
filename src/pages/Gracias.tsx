@@ -53,6 +53,20 @@ export default function Gracias() {
               </a>
               .
             </p>
+            <div className="ds-card mt-10 w-full p-5 text-center md:p-6">
+              <p className="font-semibold text-foreground">Mientras te respondemos… conoce nuestra tienda</p>
+              <p className="mt-1 text-sm text-muted-foreground">
+                La química que usamos en el taller y en los cursos, con nuestra marca propia TIQUIS MIQUIS.
+              </p>
+              <a
+                href="https://cosafinadetail.com/?utm_source=academiadetail&utm_medium=referral&utm_campaign=gracias"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 inline-block font-semibold text-brand underline underline-offset-4"
+              >
+                Visitar cosafinadetail.com
+              </a>
+            </div>
           </div>
         </section>
       </MainLayout>

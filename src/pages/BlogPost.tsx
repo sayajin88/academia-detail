@@ -14,6 +14,7 @@ import { SITE } from '@/data/site';
 
 const BlogRelatedPosts = lazy(() => import('@/components/blog/BlogRelatedPosts').then((m) => ({ default: m.BlogRelatedPosts })));
 const CtaBand = lazy(() => import('@/components/ds/CtaBand').then((m) => ({ default: m.CtaBand })));
+const TiendaCosaFina = lazy(() => import('@/components/ds/TiendaCosaFina').then((m) => ({ default: m.TiendaCosaFina })));
 
 const BASE_URL = 'https://academiadetail.com';
 
@@ -192,6 +193,12 @@ export default function BlogPostPage() {
         </article>
 
         <Suspense fallback={<div className="ds-section" aria-hidden="true" />}>
+          <TiendaCosaFina
+            campaign="blog"
+            title="Los productos del taller,"
+            accent="en tu casa"
+            lead="Pon en práctica lo que acabas de leer con la química que usamos en Detail Park, con nuestra marca propia TIQUIS MIQUIS."
+          />
           <BlogRelatedPosts posts={related} />
           <CtaBand />
         </Suspense>
