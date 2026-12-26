@@ -41,4 +41,13 @@ export const homeFaqs: FaqItem[] = [
     answer:
       'Estamos cerrando el calendario de las próximas ediciones. Déjanos tus datos o escríbenos por WhatsApp y te avisamos en cuanto haya fechas.',
   },
+  {
+    question: '¿Dónde puedo comprar los productos que se usan en los cursos?',
+    answer:
+      'En Cosa Fina Detail, la tienda online de Detail Park: cosafinadetail.com. Tiene nuestra marca propia, TIQUIS MIQUIS, y otras marcas de detailing. No hace falta ser alumno para comprar, y si dudas entre dos productos te ayuda un detailer del taller por WhatsApp.',
+    link: {
+      label: 'Visitar Cosa Fina Detail',
+      href: 'https://cosafinadetail.com/?utm_source=academiadetail&utm_medium=referral&utm_campaign=home-faq',
+    },
+  },
 ];

@@ -34,7 +34,10 @@ export default function Home() {
           <StudentReviews tone="card" />
           <BrandStrip />
           <HomeBusiness />
-          <TiendaCosaFina campaign="home-equipate" />
+          <TiendaCosaFina
+            campaign="home-equipate"
+            lead="Cosa Fina Detail es la tienda online de Detail Park, el taller de Alicante donde se imparten nuestros cursos. Ahí encuentras la química que usamos en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a la península."
+          />
           <HomeFaq />
           <CtaBand />
         </Suspense>

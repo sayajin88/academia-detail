@@ -4,6 +4,8 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 export interface FaqItem {
   question: string;
   answer: string;
+  /** Enlace opcional bajo la respuesta (no entra en el marcado FAQPage). */
+  link?: { label: string; href: string };
 }
 
 interface FaqListProps {
@@ -39,6 +41,16 @@ export function FaqList({ items, withSchema = false }: FaqListProps) {
             </AccordionTrigger>
             <AccordionContent className="pb-5 text-[0.9375rem] md:text-base leading-relaxed text-muted-foreground">
               {f.answer}
+              {f.link && (
+                <a
+                  href={f.link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 block font-semibold text-brand underline underline-offset-4"
+                >
+                  {f.link.label}
+                </a>
+              )}
             </AccordionContent>
           </AccordionItem>
         ))}
