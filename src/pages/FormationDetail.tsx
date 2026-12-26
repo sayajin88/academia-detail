@@ -94,7 +94,7 @@ export default function FormationDetailPage() {
                   campaign={`curso-${slug}`}
                   title="El material que usarás,"
                   accent="en tu casa"
-                  lead="La química profesional con la que practicamos en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a toda España."
+                  lead="La química profesional con la que practicamos en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a la península."
                 />
               )}
               <StudentReviews tone="card" />

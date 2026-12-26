@@ -28,7 +28,7 @@ export function TiendaCosaFina({
   eyebrow = 'Nuestra tienda · Cosa Fina Detail',
   title = 'Entrena con los productos',
   accent = 'del taller',
-  lead = 'La química profesional que usamos en Detail Park y en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a toda España.',
+  lead = 'La química profesional que usamos en Detail Park y en las formaciones, con nuestra marca propia TIQUIS MIQUIS. Envío en 24–72 h a la península.',
 }: TiendaCosaFinaProps) {
   return (
     <Section tone="card" size="sm" aria-labelledby="tienda-cosafina-title">
